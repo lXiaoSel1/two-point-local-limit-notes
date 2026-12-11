@@ -50,3 +50,7 @@ with an absolute implied constant. The proof uses the earlier public all-paramet
 ## Lean formalization of the first two theorems (added later on 11 December 2026)
 
 The folder [lean/](lean/README.md) contains Lean 4 sources for the adjacent-divisor-ratio theorem and the moving-shift joint theorem. Both formal theorems keep the four analytic inputs as explicit hypotheses, compile at trust level 0 against pinned dependencies, and depend only on the three standard axioms. They use four community proofs accepted on the Goldbach platform, referenced by revision. The sources were produced and checked by AI systems and have not been reviewed by a human.
+
+## Three consecutive square-root-smooth integers: positive lower density (added later on 11 December 2026)
+
+The folder [three-consecutive-smooth/](three-consecutive-smooth/README.md) contains a paper proof that, for every sufficiently large real $X$, at least $c_0X$ integers $m\le X$ have $m-1$, $m$, $m+1$ all free of prime factors above $\sqrt X$, for some $c_0>0$ that the proof does not compute. The exact proportion remains open. The proof was written by an AI system, reviewed once by an independent AI reviewer and challenged once more by another AI reviewer. It has had no human review and has no formalization. No novelty or priority is claimed.
