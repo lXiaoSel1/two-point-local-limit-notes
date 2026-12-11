@@ -1,0 +1,20 @@
+# Two conditional local limit theorems
+
+Dated 11 December 2026 (UTC). Both proofs were written by AI and independently reviewed by another AI. The manuscripts have received no human peer review and the two results have no accompanying Lean formalization. Both assume ModFiveThetaInput, ColemanVKPrimeSumInput, MRTShortExponentialInput and OpenAI007WordwiseTraceAndCutInput at the [specified upstream revision](https://github.com/Visio-Vanitas/all-scales-eps-elliott/blob/54ddb4109cf324e2c24b20917504e958e889082c/lean/AllScalesEPSElliott/LiteratureInputs.lean#L23-L135). Each manuscript gives the source and status of each input.
+
+## Adjacent divisor ratios
+
+Assume the four inputs above. Let $\tau(n)$ be the number of positive divisors of $n$, and let $o(t)=t/2^{\nu_2(t)}$ for positive integers $t$. Fix coprime positive odd integers $a,b$ and put $U=\log\log X$. There is a constant $c_{\tau,a/b}>0$, equal to the natural density of $b\,o(\tau(n+1))=a\,o(\tau(n))$, such that, for every sufficiently large real $X$, uniformly in all $m\in\mathbb Z$, the ordinary normalized count $X^{-1}\#\{1\le n\le X:\tau(n+1)/\tau(n)=2^m a/b\}$ equals $c_{\tau,a/b}e^{-m^2/(4U)}/(2\sqrt{\pi U})+O_{a,b}(U^{-5/8})$. For each fixed $0<\delta<1/8$, the relative error is $O_{a,b}(U^{-\delta})$ whenever $m^2/(4U)\le(1/8-\delta)\log U$.
+
+## Joint prime-factor counts with a moving shift
+
+Assume the four inputs above. Write $\omega(n)$ and $\Omega(n)$ for the prime-factor counts without and with multiplicity, respectively. There is an absolute $c>0$ such that for each fixed integer $\ell\ge1$ there are constants $X_0(\ell)$ and $C_\ell>0$ with the following property. For every real $X\ge X_0(\ell)$, put $U=\log\log X$. Uniformly for integers $1\le h\le e^{c\sqrt U}$, all residues $b\bmod\ell$, all $(F_1,F_2)\in\{\omega,\Omega\}^2$ and all $(k_1,k_2)\in\mathbb Z^2$, the count $\ell X^{-1}\#\{1\le n\le X:n\equiv b\pmod\ell,\ F_1(n)=k_1,\ F_2(n+h)=k_2\}$ differs from $(2\pi U)^{-1}\exp(-((k_1-U)^2+(k_2-U)^2)/(2U))$ by at most $C_\ell U^{-9/8}$. For each fixed $0<\delta<1/8$, the relative error is $O_\ell(U^{-\delta})$ when $((k_1-U)^2+(k_2-U)^2)/(2U)\le(1/8-\delta)\log U$.
+
+## Files and SHA-256
+
+| Public manuscript | SHA-256 of public file | SHA-256 of corresponding reviewed Chinese manuscript |
+| --- | --- | --- |
+| [Adjacent divisor ratios](adjacent-divisor-ratio.zh.md) | 5CA814182BB38811880AE56A6A9527844736D7E1DFAA1D88FC81927DCF221025 | BBBC6CDA00A3BF2C4EB9E00BEB14C77AE921D24415FEA5F48B0052B4524BB73A |
+| [Joint prime-factor counts with a moving shift](moving-shift-joint-erdos-kac.zh.md) | 2A1A8D59643B5D7FA2301361574F993E2517DA6BBD0DEB064ACB75BA98B4F9F1 | F0AED898C71F06D94D113233F774DAEDEB424679B3A1BC4C5A58F9D404EF3E9A |
+
+This README contains the English theorem statements and file digests. The two proof files are in Chinese. Source links and Markdown math delimiters were adapted for GitHub. The original statements, lemmas and proof text were preserved. After the review, two non-mathematical edits were made to the status notes of both public files (a book citation now points to the publisher DOI, and the wording about an imported theorem was made neutral); the digests above are those of the files in this repository.
