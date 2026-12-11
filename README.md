@@ -18,3 +18,11 @@ Assume the four inputs above. Write $\omega(n)$ and $\Omega(n)$ for the prime-fa
 | [Joint prime-factor counts with a moving shift](moving-shift-joint-erdos-kac.zh.md) | 2A1A8D59643B5D7FA2301361574F993E2517DA6BBD0DEB064ACB75BA98B4F9F1 | F0AED898C71F06D94D113233F774DAEDEB424679B3A1BC4C5A58F9D404EF3E9A |
 
 This README contains the English theorem statements and file digests. The two proof files are in Chinese. Source links and Markdown math delimiters were adapted for GitHub. The original statements, lemmas and proof text were preserved. After the review, two non-mathematical edits were made to the status notes of both public files (a book citation now points to the publisher DOI, and the wording about an imported theorem was made neutral); the digests above are those of the files in this repository.
+
+## Adjacent smooth integers (package added later on 11 December 2026)
+
+A third result is in [adjacent-smooth/](adjacent-smooth/README.md). It does not use the four inputs above. Its inputs are the pinned OpenAI preprint on the joint Dickman law for consecutive integers, Matomäki–Radziwiłł's short-interval theorems for multiplicative functions, and the one-variable estimates of Hildebrand–Tenenbaum. Like the two proofs above, it was written by AI and independently reviewed by another AI, has received no human peer review and has no Lean formalization.
+
+Put $U=\log\log X$, let $P^+(n)$ be the largest prime factor of $n$ with $P^+(1)=1$, and let $\rho$ be the Dickman–de Bruijn function. Using the cited inputs, for every sufficiently large real $X$ and uniformly for all real $u,v\ge1$, the ordinary normalized count $X^{-1}\#\{1\le n\le X:P^+(n)\le X^{1/u},\ P^+(n+1)\le X^{1/v}\}$ equals $\rho(u)\rho(v)+O(U^{-1/100})$ with an absolute implied constant. The same estimate holds for the thresholds $n^{1/u},(n+1)^{1/v}$ and for $n^{1/u},n^{1/v}$. If $1\le u,v\le\log U/(500\log\log U)$, each of the three normalized counts equals $\rho(u)\rho(v)(1+O(U^{-1/200}))$ uniformly. An all-cutoff error $O((\log X)^{-c})$ with fixed $c>0$ remains open in this work.
+
+The package README lists its files and SHA-256 digests; the all-parameter manuscript cites the fixed square-root case and seven appendices as lemmas.
