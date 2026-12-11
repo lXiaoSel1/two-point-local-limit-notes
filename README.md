@@ -26,3 +26,22 @@ A third result is in [adjacent-smooth/](adjacent-smooth/README.md). It does not 
 Put $U=\log\log X$, let $P^+(n)$ be the largest prime factor of $n$ with $P^+(1)=1$, and let $\rho$ be the Dickman–de Bruijn function. Using the cited inputs, for every sufficiently large real $X$ and uniformly for all real $u,v\ge1$, the ordinary normalized count $X^{-1}\#\{1\le n\le X:P^+(n)\le X^{1/u},\ P^+(n+1)\le X^{1/v}\}$ equals $\rho(u)\rho(v)+O(U^{-1/100})$ with an absolute implied constant. The same estimate holds for the thresholds $n^{1/u},(n+1)^{1/v}$ and for $n^{1/u},n^{1/v}$. If $1\le u,v\le\log U/(500\log\log U)$, each of the three normalized counts equals $\rho(u)\rho(v)(1+O(U^{-1/200}))$ uniformly. An all-cutoff error $O((\log X)^{-c})$ with fixed $c>0$ remains open in this work.
 
 The package README lists its files and SHA-256 digests; the all-parameter manuscript cites the fixed square-root case and seven appendices as lemmas.
+
+## Adjacent smooth integers with a log-power error (package added later on 11 December 2026)
+
+A further package is in [adjacent-smooth/log-power/](adjacent-smooth/log-power/README.md). The package above records that an all-cutoff error of size a negative power of log X was open when it was written; this later package contains a paper proof of that bound, and a corollary on the ordering of largest prime factors. Its inputs are the pinned OpenAI preprint on ordinary two-point correlations, a Tao–Teräväinen preprint, and published theorems of Matomäki–Radziwiłł, Matomäki–Radziwiłł–Tao, Ford and Hildebrand–Tenenbaum; the package README lists them with versions. The proofs were written by AI, independently reviewed by a second AI and given a targeted AI check; they have received no human peer review and are not formalized.
+
+**Joint theorem.** Let $P^+(n)$ be the largest prime factor of $n$, with $P^+(1)=1$, and let $ho$ be the Dickman–de Bruijn function. There are absolute constants $c,C>0$ and $X_0$ such that for every real $X\ge X_0$ and all real $u,v\ge1$,
+$$
+ \left|\frac1X\sum_{1\le n\le X}\mathbf 1_{P^+(n)\le X^{1/u}}
+   \mathbf 1_{P^+(n+1)\le X^{1/v}}-\rho(u)\rho(v)\right|
+ \le C(\log X)^{-c}.
+$$
+The error is absolute and uniform in $u,v$. The same conclusion holds with moving thresholds $n^{1/u},(n+1)^{1/v}$, and with $n^{1/u},n^{1/v}$. For $u=v=2$, the main term is $(1-\log 2)^2$.
+
+**Strict ordering corollary.** For every sufficiently large real $X$, with $U=\log\log X$, and for either relation $\triangleleft\in\{<,>\}$, one has
+$$
+ \frac1X\#\{1\le n\le X:P^+(n)\triangleleft P^+(n+1)\}
+   =\frac12+O(U^{-1/200}),
+$$
+with an absolute implied constant. The proof uses the earlier public all-parameter joint estimate, equation (1).
