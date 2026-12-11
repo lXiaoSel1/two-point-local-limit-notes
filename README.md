@@ -31,7 +31,8 @@ The package README lists its files and SHA-256 digests; the all-parameter manusc
 
 A further package is in [adjacent-smooth/log-power/](adjacent-smooth/log-power/README.md). The package above records that an all-cutoff error of size a negative power of log X was open when it was written; this later package contains a paper proof of that bound, and a corollary on the ordering of largest prime factors. Its inputs are the pinned OpenAI preprint on ordinary two-point correlations, a Tao–Teräväinen preprint, and published theorems of Matomäki–Radziwiłł, Matomäki–Radziwiłł–Tao, Ford and Hildebrand–Tenenbaum; the package README lists them with versions. The proofs were written by AI, independently reviewed by a second AI and given a targeted AI check; they have received no human peer review and are not formalized.
 
-**Joint theorem.** Let $P^+(n)$ be the largest prime factor of $n$, with $P^+(1)=1$, and let $ho$ be the Dickman–de Bruijn function. There are absolute constants $c,C>0$ and $X_0$ such that for every real $X\ge X_0$ and all real $u,v\ge1$,
+**Joint theorem.** Let $P^+(n)$ be the largest prime factor of $n$, with $P^+(1)=1$, and let $
+ho$ be the Dickman–de Bruijn function. There are absolute constants $c,C>0$ and $X_0$ such that for every real $X\ge X_0$ and all real $u,v\ge1$,
 $$
  \left|\frac1X\sum_{1\le n\le X}\mathbf 1_{P^+(n)\le X^{1/u}}
    \mathbf 1_{P^+(n+1)\le X^{1/v}}-\rho(u)\rho(v)\right|
@@ -45,3 +46,7 @@ $$
    =\frac12+O(U^{-1/200}),
 $$
 with an absolute implied constant. The proof uses the earlier public all-parameter joint estimate, equation (1).
+
+## Lean formalization of the first two theorems (added later on 11 December 2026)
+
+The folder [lean/](lean/README.md) contains Lean 4 sources for the adjacent-divisor-ratio theorem and the moving-shift joint theorem. Both formal theorems keep the four analytic inputs as explicit hypotheses, compile at trust level 0 against pinned dependencies, and depend only on the three standard axioms. They use four community proofs accepted on the Goldbach platform, referenced by revision. The sources were produced and checked by AI systems and have not been reviewed by a human.
