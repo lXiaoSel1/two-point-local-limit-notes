@@ -54,3 +54,7 @@ The folder [lean/](lean/README.md) contains Lean 4 sources for the adjacent-divi
 ## Three consecutive square-root-smooth integers: positive lower density (added later on 11 December 2026)
 
 The folder [three-consecutive-smooth/](three-consecutive-smooth/README.md) contains a paper proof that, for every sufficiently large real $X$, at least $c_0X$ integers $m\le X$ have $m-1$, $m$, $m+1$ all free of prime factors above $\sqrt X$, for some $c_0>0$ that the proof does not compute. The exact proportion remains open. The proof was written by an AI system, reviewed once by an independent AI reviewer and challenged once more by another AI reviewer. It has had no human review and has no formalization. No novelty or priority is claimed.
+
+## Exact density of three consecutive square-root-smooth integers: a reduction (added later on 11 December 2026)
+
+The folder [three-consecutive-smooth/exact-density/](three-consecutive-smooth/exact-density/README.md) contains a paper reduction of the open problem whether the proportion of three consecutive integers free of prime factors above $\sqrt X$ tends to $(1-\log 2)^3$. Given the one-point and two-point inputs, the problem is equivalent to the vanishing of one signed discrepancy over the large prime factor of the middle integer. That discrepancy estimate is not proved here; the problem remains open. The note was written by an AI system and reviewed by an independent AI reviewer. It has had no human review and has no formalization. No novelty or priority is claimed.
